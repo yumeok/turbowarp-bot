@@ -10,6 +10,9 @@ app.use(express.json());
 const client = new OpenAI({
   apiKey: process.env.OPENAI_API_KEY,
 });
+app.get("/", (req, res) => {
+  res.send("Chatbot server is running!");
+});
 
 app.post("/chat", async (req, res) => {
   try {
