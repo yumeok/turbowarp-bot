@@ -17,7 +17,7 @@ app.get("/", (req, res) => {
 app.post("/chat", async (req, res) => {
   try {
     const response = await client.responses.create({
-      model: "gpt-5",
+      model: "gpt-4.1-mini",
       input: req.body.message,
     });
 
