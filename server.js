@@ -21,8 +21,7 @@ app.post("/chat", async (req, res) => {
       input: req.body.message,
     });
 
-    res.json({
-      reply: response.output_text,
+    res.send(response.output_text);
     });
   } catch (err) {
     console.error(err);
