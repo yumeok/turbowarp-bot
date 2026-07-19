@@ -22,7 +22,7 @@ app.post("/chat", async (req, res) => {
     });
 
     res.send(response.output_text);
-    });
+
   } catch (err) {
     console.error(err);
     res.status(500).json({
